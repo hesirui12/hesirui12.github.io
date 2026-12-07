@@ -1,0 +1,14 @@
+info:
+  title: kqie的博客
+  subtitle: Redefine Your Hexo Journey.
+  author: kqie
+  url: https://hesirui12.github.io
+
+home_banner:
+  image:
+    light: /images/baijingheizi.jpg
+    dark: /images/baijingheizi.jpg
+  title: Kqie的博客
+  text_color:
+    light: "rgba(190, 190, 191, 1)"
+    dark: "rgba(190, 190, 191, 1)"
